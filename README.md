@@ -65,27 +65,15 @@ Process:
 
 ### 1. New Lead Automation Workflow
 
-![New Lead Automation](screenshots/01-new-lead-workflow.png)
-
 ### 2. Automated Follow-up Workflow
-
-![Follow-up Workflow](screenshots/02-follow-up-workflow.png)
 
 ### 3. Google Sheets Lead Database
 
-![Lead Database](screenshots/03-google-sheets-database.png)
-
 ### 4. Telegram New Lead Notification
-
-![Telegram Notification](screenshots/04-telegram-notification.png)
 
 ### 5. Automated Acknowledgement Email
 
-![Acknowledgement Email](screenshots/05-acknowledgement-email.png)
-
 ### 6. Automated Follow-up Email
-
-![Follow-up Email](screenshots/06-follow-up-email.png)
 
 ## Business Benefits
 
